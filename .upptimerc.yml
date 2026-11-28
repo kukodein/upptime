@@ -11,6 +11,10 @@ sites:
     url: https://unggulaneducation.com
   - name: MTsN Semarang
     url: https://mtsnsemarang.sch.id
+  - name: AMz.my.id
+    url: https://amz.my.id
+  - name: Zakki.my.id
+    url: https://zakki.my.id
 
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
