@@ -24,7 +24,7 @@ status-website:
   logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
   name: Upptime Kukode
   introTitle: "**Upptime** for website that maintenance by Kukode."
-  introMessage: **Real-time** data from our GitHub repository. No server required — just GitHub Actions, Issues, and Pages.
+  introMessage: "**Real-time** data from our GitHub repository. No server required — just GitHub Actions, Issues, and Pages."
   navbar:
     - title: Status
       href: /
