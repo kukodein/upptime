@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/kukode.com.ico",
     "slug": "kukode",
     "status": "up",
-    "uptime": "15.93%",
+    "uptime": "16.11%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "43.17%",
-    "uptimeMonth": "15.93%",
-    "uptimeYear": "15.93%",
+    "uptimeWeek": "43.76%",
+    "uptimeMonth": "16.11%",
+    "uptimeYear": "16.11%",
     "time": 304,
     "timeDay": 295,
     "timeWeek": 199,
@@ -78,11 +78,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/unggulaneducation.com.ico",
     "slug": "unggulan-education",
     "status": "down",
-    "uptime": "98.84%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "96.77%",
-    "uptimeMonth": "98.84%",
-    "uptimeYear": "98.84%",
+    "uptime": "98.64%",
+    "uptimeDay": "95.92%",
+    "uptimeWeek": "96.18%",
+    "uptimeMonth": "98.64%",
+    "uptimeYear": "98.64%",
     "time": 2964,
     "timeDay": 3100,
     "timeWeek": 3340,
@@ -91,7 +91,7 @@
     "dailyMinutesDown": {
       "2026-12-17": 59,
       "2026-12-16": 266,
-      "2026-12-18": 0
+      "2026-12-18": 59
     }
   },
   {
